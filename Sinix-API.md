@@ -15,5 +15,14 @@
 - [ ] `remote.disconnect(username)` - Disconnect specific user
 - [ ] `remote.listen(user, event, () => {})` - Listen for specific event by specific user
 
+**Payload**
+
+```
+{
+  "event_type": "DB|REMOTE",
+  "payload": {}
+}
+```
+
 **References**
 - [TinyDB](https://docs.rs/tinydb/0.0.7/tinydb/)
