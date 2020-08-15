@@ -17,11 +17,11 @@
 
 **Payload**
 
-```
+```json
 {
   "event_type": "DB|REMOTE",
   "payload": {
-    "action": "create
+    "action": "create",
     "data": {}
   }
 }
