@@ -20,7 +20,10 @@
 ```
 {
   "event_type": "DB|REMOTE",
-  "payload": {}
+  "payload": {
+    "action": "create
+    "data": {}
+  }
 }
 ```
 
